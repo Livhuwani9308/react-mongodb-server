@@ -1,0 +1,10 @@
+# Angular
+node_modules/
+dist/
+
+# .NET
+bin/
+obj/
+
+# General
+*.log
